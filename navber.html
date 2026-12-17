@@ -1,33 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mustafa | Web Developer Portfolio</title>
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FWST6XPG9F"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-FWST6XPG9F');
-</script>
-<meta name="description" content="Mustafa's Web Developer Portfolio — explore HTML, CSS and JavaScript projects, websites, online stores and web development work.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="keywords" content="Mustafa web developer, HTML, CSS, JavaScript, portfolio website, web development">
+    <title>Mustafa | Web Developer Portfolio</title>
 
-<meta name="author" content="Mustafa">
+    <meta name="description" content="Mustafa's Web Developer Portfolio — explore HTML, CSS and JavaScript projects, websites and web development work.">
 
-<meta name="robots" content="index, follow">
+    <meta name="author" content="Mustafa">
+    <meta name="robots" content="index, follow">
 
-<link rel="canonical" href="https://mustafa561169.github.io/GM-Portfolio/">
+    <link rel="canonical" href="https://mustafa561169.github.io/GM-Portfolio/">
 
-<meta property="og:title" content="Mustafa | Web Developer Portfolio">
-<meta property="og:description" content="Explore Mustafa's web development projects and skills.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://mustafa561169.github.io/GM-Portfolio/">
-
+</head>
 <style>
 *{
     margin:0;
@@ -83,7 +70,7 @@ nav a:hover{color:#ff3131;}
     display:flex;
     align-items:center;
     background:
-       linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.9)),
+      linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.9)),
       radial-gradient(circle at top right,#ff3131 0,transparent 28%);
 }
 
@@ -229,6 +216,15 @@ section{
     background:#fff;
     color:#111;
 }
+   
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
 
 .about{
     background:#111;
@@ -315,19 +311,24 @@ footer span{color:#ff3131;}
         <a href="#contact">Contact</a>
     </nav>
 </header>
-
-<section class="hero">
+<section class="hero" id="home">
     <div class="hero-content">
-        <div class="badge">I AM MUSTAFA</div>
-        <h1>WELCOME TO <span>MY PORTFOLIO</span></h1>
+
+        <div class="badge">FRONTEND WEB DEVELOPER</div>
+
+        <h1>HI, I'M <span>MUSTAFA</span></h1>
+
         <p>
-            Hello! My name is Mustafa. I am learning Web Development
-            and building websites with HTML, CSS and JavaScript.
-            This portfolio shows my projects and my progress.
+            I build modern, responsive and attractive websites
+            using HTML, CSS and JavaScript.
+            I help businesses create a strong online presence
+            with clean and user-friendly designs.
         </p>
 
         <a href="#projects" class="btn">View My Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
+
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+
     </div>
 </section>
 
@@ -338,22 +339,28 @@ footer span{color:#ff3131;}
     </div>
 
     <div class="about-box">
-        <p>
-            Hello! My name is Mustafa. I am learning Web Development.
-            I am currently learning HTML and CSS, and I want to become
-            a professional Web Developer in the future.
-        </p>
-        <p>
-            I enjoy creating attractive websites and improving my coding
-            skills by building real projects.
-        </p>
+       
+<p>
+    Hello! I'm Mustafa, a passionate Frontend Web Developer
+    who enjoys creating modern, responsive and user-friendly websites.
+    I work with HTML, CSS and JavaScript to turn ideas into
+    attractive and functional web experiences.
+</p>
+
+<p>
+    I have built several projects, including business websites,
+    online stores and other web applications. I am always
+    learning new technologies, improving my skills and
+    looking forward to working on real-world projects.
+</p>
+
     </div>
 </section>
 
 <section id="skills">
     <div class="section-title">
         <h2>MY <span>SKILLS</span></h2>
-        <p>Technologies I am learning.</p>
+        <p>Technologies I work with.</p>
     </div>
 
     <div class="skills">
@@ -370,86 +377,136 @@ footer span{color:#ff3131;}
         <h2>MY <span>PROJECTS</span></h2>
         <p>Click a button to open my websites.</p>
     </div>
+        
+<div class="project">
 
-    <div class="projects">
+    <img src="Portfolio Images/cycle.jpg.png"Cycle Website" class="project-image">
 
-        <div class="project">
-            <div class="project-icon">🚲</div>
-            <h3>Cycle Website</h3>
-            <p>
-                A bicycle website made with HTML and CSS,
-                featuring cycle information and a clean layout.
-            </p>
-            <a href="cycle.html">View Project</a>
-        </div>
+    <h3>Cycle Website</h3>
 
-        <div class="project">
-            <div class="project-icon">🌸</div>
-            <h3>Perfume Website</h3>
-            <p>
-                A perfume website with product sections,
-                information and an attractive design.
-            </p>
-            <a href="prefuem.html">View Project</a>
-        </div>
-
-        <div class="project">
-            <div class="project-icon">💻</div>
-            <h3>My Portfolio</h3>
-            <p>
-                This portfolio website presents my skills,
-                projects and my journey in web development.
-            </p>
-            <a href="#home" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">You Are Here</a>
-        </div>
-
-        <div class="project">
-            <div class="project-icon">🛒</div>
-            <h3>Online Store</h3>
-            <p>
-                A simple online shopping website made using
-                HTML and CSS.
-            </p>
-            <a href="shop.html">View Store</a>
-        </div>
-
-        <div class="project">
-            <div class="project-icon">🚗</div>
-            <h3>Mustafa Cars</h3>
-            <p>
-                A modern car website featuring luxury cars,
-                sports cars, categories and a professional layout.
-            </p>
-            <a href="c3.html">View Cars</a>
-        </div>
-      <div class="project">
-    <div class="project-icon">⌚</div>
-    <h3>Mustafa Watches</h3>
     <p>
-        A modern watch website featuring luxury watches,
-        smart watches, stylish collections and a professional layout.
+       A modern and attractive Cycle Shop website built with HTML and CSS.
+       Explore different bicycles, view their details and discover the
+       perfect cycle for your daily rides, fitness and adventures.
     </p>
-    <a href="watch.html">View Watches</a>
+
+    <a href="cycle.html">View Project</a>
 </div>
-       <div class="project">
-    <div class="project-icon">📱</div>
-    <h3>Mustafa iPhones</h3>
+    
+
+<div class="project">
+
+    <img src="Portfolio Images/perfume.jpg.png"
+         alt="Perfume Website"
+         class="project-image">
+
+    <h3>Perfume Website</h3>
+
     <p>
-        A modern iPhone website featuring the latest iPhone models,
-        premium designs, advanced cameras and powerful performance.
+        A stylish and elegant Perfume Shop website built with HTML and CSS.
+        Explore a variety of beautiful fragrances, discover your favorite
+        scents and find the perfect perfume for every occasion.
     </p>
-    <a href="test.html">View iPhones</a>
+
+    <a href="prefuem.html">View Project</a>
+
 </div>
-          <div class="project">
-    <div class="project-icon">🌦️</div>
-    <h3>Mustafa Weather</h3>
+
+ 
+<div class="project">
+
+    <img src="Portfolio Images/portfolio.jpg.png"
+         alt="Mustafa Portfolio"
+         class="project-image">
+
+    <h3>My Portfolio</h3>
+
     <p>
-        A modern weather website providing live weather updates,
-        temperature details, forecasts and real-time weather conditions.
+        A professional personal portfolio website built with HTML,
+        CSS and JavaScript. Explore my skills, completed projects
+        and web development journey.
     </p>
-    <a href="weather.html">View Weather</a>
-</div>CC  
-    </div>
+
+    <a href="#home">View Portfolio</a>
+
+</div>
+
+<div class="project">
+    <img src="Portfolio Images/store.jpg.png"
+         alt="Online Store Website"
+         class="project-image">
+
+    <h3>Online Store</h3>
+
+    <p>
+        A modern and responsive Online Store website built with HTML,
+        CSS and JavaScript. Explore different products, view product
+        details and enjoy a simple and user-friendly shopping experience.
+    </p>
+
+    <a href="shop.html">View Project</a>
+</div>
+<div class="project">
+    <img src="Portfolio Images/cars.jpg.png"
+         alt="Mustafa Cars Website"
+         class="project-image">
+
+    <h3>Mustafa Cars</h3>
+
+    <p>
+        A modern and stylish Car Showroom website built with HTML,
+        CSS and JavaScript. Explore different cars, view their
+        features and discover beautiful vehicles with a user-friendly design.
+    </p>
+
+    <a href="c3.html">View Project</a>
+</div>
+<div class="project">
+    <img src="Portfolio Images/watches.jpg.png"
+         alt="Watch Store Website"
+         class="project-image">
+
+    <h3>Watch Store</h3>
+
+    <p>
+        A professional and attractive Watch Store website built with HTML,
+        CSS and JavaScript. Explore stylish smartwatches and luxury watches,
+        check product details and discover your favorite timepieces.
+    </p>
+
+    <a href="watch.html">View Project</a>
+</div>
+<div class="project">
+    <img src="Portfolio Images/apple.jpg.png"
+         alt="iPhone Website"
+         class="project-image">
+
+    <h3>iPhone Website</h3>
+
+    <p>
+        A modern and premium iPhone website built with HTML,
+        CSS and JavaScript. Explore different iPhone models,
+        discover their features and view stylish product designs.
+    </p>
+
+    <a href="test.html">View Project</a>
+</div>
+<div class="project">
+    <img src="Portfolio Images/weather.jpg.png"
+         alt="Weather Website"
+         class="project-image">
+
+    <h3>Weather Website</h3>
+
+    <p>
+        A modern Weather Forecast website built with HTML, CSS
+        and JavaScript. Check live weather conditions, temperature
+        and weather updates to stay informed about the weather.
+    </p>
+
+    <a href="weather.html">View Project</a>
+</div>
+</div>
 </section>
 
 <section id="contact">
@@ -463,6 +520,13 @@ footer span{color:#ff3131;}
         <p><strong>Email:</strong> <a href="mailto:mustafasheik720@gmail.com">mustafasheik720@gmail.com</a></p>
         <br>
         <a href="mailto:mustafasheik720@gmail.com" class="btn">Send Email</a>
+        <br><br>
+
+<a href="https://wa.me/923182714233" 
+   class="btn" 
+   target="_blank">
+   Chat on WhatsApp
+</a>
     </div>
 </section>
 
@@ -472,3 +536,4 @@ footer span{color:#ff3131;}
 
 </body>
 </html>
+
