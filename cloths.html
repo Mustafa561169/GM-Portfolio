@@ -1,0 +1,616 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GM FASHION | Men's Clothing Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+header {
+    background: #111;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.cart-count {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 470px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d4af37;
+}
+
+.hero p {
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: #d4af37;
+    color: black;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.section {
+    padding: 60px 7%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: #d4af37;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.category-btn {
+    background: #171717;
+    color: white;
+    border: 1px solid #444;
+    padding: 11px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: #d4af37;
+    color: black;
+    border-color: #d4af37;
+}
+
+.search-box {
+    display: block;
+    width: min(100%, 450px);
+    margin: 0 auto 35px;
+    padding: 14px;
+    background: #171717;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 4px;
+    outline: none;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    border-color: #d4af37;
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+.product-info p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+.product-info select {
+    width: 100%;
+    padding: 10px;
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    margin-bottom: 10px;
+}
+
+.product-info button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #d4af37;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.product-info button:hover {
+    background: white;
+}
+
+.cart-section {
+    background: #121212;
+    padding: 45px 7%;
+}
+
+.cart-section h2 {
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #333;
+    flex-wrap: wrap;
+}
+
+.remove-btn {
+    color: #ff7777;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.total {
+    color: #d4af37;
+    font-size: 23px;
+    margin: 22px 0;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #25d366;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+}
+
+.about {
+    text-align: center;
+    padding: 60px 10%;
+    line-height: 1.8;
+}
+
+.about p {
+    color: #aaa;
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+footer {
+    background: #050505;
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 25px;
+    color: #999;
+}
+
+@media(max-width: 1000px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-card img {
+        height: 190px;
+    }
+
+    .section {
+        padding: 40px 4%;
+    }
+}
+
+@media(max-width: 400px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 280px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GM FASHION</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#cart">Cart <span class="cart-count" id="cartCount">0</span></a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>STYLE THAT <span>DEFINES YOU</span></h1>
+        <p>
+            Discover premium men's fashion at GM Fashion.
+            Explore stylish shirts, pants, jeans, T-shirts
+            and jackets made for your everyday lifestyle.
+        </p>
+        <a href="#products" class="shop-btn">SHOP NOW</a>
+    </div>
+</section>
+
+<section class="section" id="products">
+    <h2 class="section-title">OUR <span>COLLECTION</span></h2>
+    <p class="subtitle">Discover your perfect style</p>
+
+    <div class="categories">
+        <button class="category-btn active" onclick="filterProducts('All', this)">All</button>
+        <button class="category-btn" onclick="filterProducts('Shirts', this)">Shirts</button>
+        <button class="category-btn" onclick="filterProducts('Pants', this)">Pants</button>
+        <button class="category-btn" onclick="filterProducts('Jeans', this)">Jeans</button>
+        <button class="category-btn" onclick="filterProducts('T-Shirts', this)">T-Shirts</button>
+        <button class="category-btn" onclick="filterProducts('Jackets', this)">Jackets</button>
+    </div>
+
+    <input
+        type="text"
+        class="search-box"
+        id="searchInput"
+        placeholder="Search your favourite product..."
+        oninput="searchProducts()"
+    >
+
+    <div class="products" id="productContainer"></div>
+</section>
+
+<section class="cart-section" id="cart">
+    <h2>YOUR SHOPPING CART</h2>
+    <div id="cartItems">Your cart is empty.</div>
+    <h3 class="total" id="totalPrice">Total: Rs. 0</h3>
+    <button class="whatsapp-btn" onclick="orderWhatsApp()">
+        ORDER ON WHATSAPP
+    </button>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT <span>GM FASHION</span></h2>
+    <p>
+        GM Fashion brings you modern, stylish and comfortable
+        men's clothing. Our collection includes premium shirts,
+        pants, jeans, T-shirts and jackets. We believe that
+        great fashion should make you feel confident every day.
+        Discover your style with GM Fashion.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 GM FASHION. All Rights Reserved.</p>
+    <p>Designed for Modern Men's Fashion</p>
+</footer>
+
+<script>
+const products = [
+    {name:"Classic White Shirt",cat:"Shirts",price:2500,img:"photo-1603252109303-2751441dd157"},
+    {name:"Black Formal Shirt",cat:"Shirts",price:2800,img:"photo-1598033129183-c4f50c736f10"},
+    {name:"Premium Casual Shirt",cat:"Shirts",price:3000,img:"photo-1602810318383-e386cc2a3ccf"},
+    {name:"Blue Denim Shirt",cat:"Shirts",price:3200,img:"photo-1596755094514-f87e34085b2c"},
+    {name:"Men's Office Shirt",cat:"Shirts",price:3500,img:"photo-1603252110481-7ba873bf42ab"},
+    {name:"Slim Fit Shirt",cat:"Shirts",price:2900,img:"photo-1620012253295-c15a3e2a6d1e"},
+    {name:"Casual Printed Shirt",cat:"Shirts",price:2700,img:"photo-1603252109360-909baaf261c7"},
+    {name:"Premium Blue Shirt",cat:"Shirts",price:3300,img:"photo-1603252110481-7ba873bf42ab"},
+
+    {name:"Black Formal Pants",cat:"Pants",price:3500,img:"photo-1473966968600-fa801b869a1a"},
+    {name:"Classic Grey Pants",cat:"Pants",price:3800,img:"photo-1506629905607-d9c297d5f1a8"},
+    {name:"Slim Fit Trousers",cat:"Pants",price:4000,img:"photo-1517438476312-10d79c077509"},
+    {name:"Casual Cotton Pants",cat:"Pants",price:3200,img:"photo-1515886657613-9f3515b0c78f"},
+    {name:"Premium Beige Pants",cat:"Pants",price:3900,img:"photo-1473966968600-fa801b869a1a"},
+    {name:"Office Wear Pants",cat:"Pants",price:4200,img:"photo-1506629905607-d9c297d5f1a8"},
+    {name:"Modern Black Trousers",cat:"Pants",price:3600,img:"photo-1517438476312-10d79c077509"},
+    {name:"Everyday Pants",cat:"Pants",price:3000,img:"photo-1515886657613-9f3515b0c78f"},
+
+    {name:"Blue Classic Jeans",cat:"Jeans",price:4000,img:"photo-1542272604-787c3835535d"},
+    {name:"Black Slim Jeans",cat:"Jeans",price:4200,img:"photo-1541099649105-f69ad21f3246"},
+    {name:"Light Blue Jeans",cat:"Jeans",price:3900,img:"photo-1542272604-787c3835535d"},
+    {name:"Ripped Fashion Jeans",cat:"Jeans",price:4500,img:"photo-1541099649105-f69ad21f3246"},
+    {name:"Dark Denim Jeans",cat:"Jeans",price:4300,img:"photo-1542272604-787c3835535d"},
+    {name:"Street Style Jeans",cat:"Jeans",price:4700,img:"photo-1541099649105-f69ad21f3246"},
+    {name:"Regular Fit Jeans",cat:"Jeans",price:3800,img:"photo-1542272604-787c3835535d"},
+    {name:"Premium Denim Jeans",cat:"Jeans",price:4900,img:"photo-1541099649105-f69ad21f3246"},
+
+    {name:"Black Basic T-Shirt",cat:"T-Shirts",price:1500,img:"photo-1521572163474-6864f9cf17ab"},
+    {name:"White Premium T-Shirt",cat:"T-Shirts",price:1600,img:"photo-1503342217505-b0a15ec3261c"},
+    {name:"Oversized T-Shirt",cat:"T-Shirts",price:2000,img:"photo-1521572163474-6864f9cf17ab"},
+    {name:"Graphic Print T-Shirt",cat:"T-Shirts",price:1800,img:"photo-1503342217505-b0a15ec3261c"},
+    {name:"Casual Grey T-Shirt",cat:"T-Shirts",price:1700,img:"photo-1521572163474-6864f9cf17ab"},
+    {name:"Premium Cotton T-Shirt",cat:"T-Shirts",price:1900,img:"photo-1503342217505-b0a15ec3261c"},
+    {name:"Streetwear T-Shirt",cat:"T-Shirts",price:2100,img:"photo-1521572163474-6864f9cf17ab"},
+    {name:"Classic Navy T-Shirt",cat:"T-Shirts",price:1600,img:"photo-1503342217505-b0a15ec3261c"},
+
+    {name:"Black Leather Jacket",cat:"Jackets",price:8500,img:"photo-1551028719-00167b16eac5"},
+    {name:"Brown Casual Jacket",cat:"Jackets",price:7500,img:"photo-1521223890158-f9f7c3d5d504"},
+    {name:"Modern Denim Jacket",cat:"Jackets",price:6500,img:"photo-1591047139829-d91aecb6caea"},
+    {name:"Winter Fashion Jacket",cat:"Jackets",price:9000,img:"photo-1551028719-00167b16eac5"},
+    {name:"Premium Street Jacket",cat:"Jackets",price:8000,img:"photo-1521223890158-f9f7c3d5d504"},
+    {name:"Classic Denim Jacket",cat:"Jackets",price:7000,img:"photo-1591047139829-d91aecb6caea"},
+    {name:"Urban Style Jacket",cat:"Jackets",price:7800,img:"photo-1551028719-00167b16eac5"},
+    {name:"Everyday Jacket",cat:"Jackets",price:7200,img:"photo-1521223890158-f9f7c3d5d504"}
+];
+
+let cart = [];
+let currentCategory = "All";
+
+function displayProducts(list) {
+    const container = document.getElementById("productContainer");
+    container.innerHTML = "";
+
+    if (list.length === 0) {
+        container.innerHTML = "<p>No products found.</p>";
+        return;
+    }
+
+    list.forEach((product) => {
+        const index = products.indexOf(product);
+
+        container.innerHTML += `
+            <div class="product-card">
+                <img
+                    src="https://images.unsplash.com/${product.img}?auto=format&fit=crop&w=600&q=80"
+                    alt="${product.name}"
+                >
+                <div class="product-info">
+                    <h3>${product.name}</h3>
+                    <p>${product.cat} | Premium Collection</p>
+                    <div class="price">Rs. ${product.price.toLocaleString("en-PK")}</div>
+
+                    <select id="size-${index}">
+                        <option value="">Select Size</option>
+                        <option value="S">Small (S)</option>
+                        <option value="M">Medium (M)</option>
+                        <option value="L">Large (L)</option>
+                        <option value="XL">Extra Large (XL)</option>
+                    </select>
+
+                    <button onclick="addToCart(${index})">
+                        ADD TO CART
+                    </button>
+                </div>
+            </div>
+        `;
+    });
+}
+
+function filterProducts(category, button) {
+    currentCategory = category;
+
+    document.querySelectorAll(".category-btn").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+    searchProducts();
+}
+
+function searchProducts() {
+    const search = document.getElementById("searchInput").value.toLowerCase();
+
+    const filtered = products.filter(product => {
+        const matchesCategory =
+            currentCategory === "All" || product.cat === currentCategory;
+
+        const matchesSearch =
+            product.name.toLowerCase().includes(search) ||
+            product.cat.toLowerCase().includes(search);
+
+        return matchesCategory && matchesSearch;
+    });
+
+    displayProducts(filtered);
+}
+
+function addToCart(index) {
+    const size = document.getElementById("size-" + index).value;
+
+    if (!size) {
+        alert("Please select your size first!");
+        return;
+    }
+
+    cart.push({
+        ...products[index],
+        size: size
+    });
+
+    updateCart();
+    alert("Product added to your cart!");
+}
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    updateCart();
+}
+
+function updateCart() {
+    const cartItems = document.getElementById("cartItems");
+    const totalPrice = document.getElementById("totalPrice");
+
+    document.getElementById("cartCount").innerText = cart.length;
+
+    if (cart.length === 0) {
+        cartItems.innerHTML = "Your cart is empty.";
+        totalPrice.innerText = "Total: Rs. 0";
+        return;
+    }
+
+    let total = 0;
+    cartItems.innerHTML = "";
+
+    cart.forEach((item, index) => {
+        total += item.price;
+
+        cartItems.innerHTML += `
+            <div class="cart-item">
+                <span>${item.name} | Size: ${item.size}</span>
+                <span>Rs. ${item.price.toLocaleString("en-PK")}</span>
+                <button class="remove-btn" onclick="removeItem(${index})">
+                    Remove
+                </button>
+            </div>
+        `;
+    });
+
+    totalPrice.innerText =
+        "Total: Rs. " + total.toLocaleString("en-PK");
+}
+
+function orderWhatsApp() {
+    if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+
+    let message = "Hello GM Fashion! I want to place an order:%0A%0A";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        message += `${index + 1}. ${item.name} - Size: ${item.size} - Rs. ${item.price}%0A`;
+        total += item.price;
+    });
+
+    message += `%0ATotal: Rs. ${total}`;
+
+    // Replace this number with your WhatsApp number.
+    const phoneNumber = "923001234567";
+
+    window.open(
+        "https://wa.me/" + phoneNumber + "?text=" + message,
+        "_blank"
+    );
+}
+
+displayProducts(products);
+</script>
+
+</body>
+</html>
+
