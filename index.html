@@ -1,9 +1,112 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta http-equiv="refresh" content="0; url=navber.html">
-    <title>GM Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GM Shoes Store</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<header>
+    <h2 class="logo">GM SHOES</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart</a>
+        <a href="#about">About</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>PREMIUM SHOES COLLECTION</h1>
+    <p>Step Into Style, Comfort And Confidence</p>
+    <a href="#products" class="main-btn">Shop Now</a>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Shoe Collection</h2>
+    <p>Choose Your Favourite Shoes</p>
+
+    <div class="categories">
+        <button class="category-btn active" data-category="All">All</button>
+        <button class="category-btn" data-category="Sneakers">Sneakers</button>
+        <button class="category-btn" data-category="Sports">Sports</button>
+        <button class="category-btn" data-category="Casual">Casual</button>
+        <button class="category-btn" data-category="Formal">Formal</button>
+        <button class="category-btn" data-category="Leather">Leather</button>
+        <button class="category-btn" data-category="Boots">Boots</button>
+        <button class="category-btn" data-category="Sandals">Sandals</button>
+    </div>
+
+    <div class="product-container" id="productContainer"></div>
+</section>
+
+<section class="cart" id="cart">
+    <h2>Shopping Cart</h2>
+
+    <div id="cartItems">Your cart is empty.</div>
+
+    <h3 id="total">Total: Rs. 0</h3>
+
+    <form class="order-form" id="orderForm">
+        <h2>Order Details</h2>
+
+        <input
+            type="text"
+            id="customer"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Your Phone Number"
+            required
+        >
+
+        <input
+            type="text"
+            id="address"
+            placeholder="Your Delivery Address"
+            required
+        >
+
+        <button type="submit" id="whatsappBtn">
+            Order on WhatsApp
+        </button>
+    </form>
+</section>
+
+<section class="about" id="about">
+    <div class="about-image">
+        <img src="m2.jpeg" alt="GM Shoes">
+    </div>
+
+    <div class="about-text">
+        <h2>About GM Shoes</h2>
+        <p>
+            Welcome to GM Shoes Store. We provide stylish,
+            comfortable and premium footwear for everyone.
+        </p>
+    </div>
+</section>
+
+<section class="contact" id="Contact">
+    <h2>Contact Us</h2>
+    <p>Choose your favourite shoes and order through WhatsApp.</p>
+</section>
+
+<footer>
+    <h3>GM SHOES</h3>
+    <p>Quality | Comfort | Style</p>
+    <p>© 2026 GM Shoes. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
